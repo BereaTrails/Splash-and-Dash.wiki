@@ -5,6 +5,8 @@ Changes you make are made live at [bereatrails.github.io/Splash-and-Dash](http:/
 
 Editing Detailed Pages requires Markdown:
 
+Markdown is a neat way to write the content of websites in a way that is human readable. Blogs, forums, and Q&A boards use it often. It's a useful skill to learn.
+
 - [Markdown Tutorial](http://www.markdowntutorial.com/)
 - [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 
@@ -41,7 +43,7 @@ This is where you use Markdown.
 
 ### Key Points:
 
-- Do **NOT** edit anything between the two rows of "---" at the top of these files. This signals information to the site that is not seen by the user.
+- Do **NOT** edit anything between the two rows of "- - -" at the top of these files. This signals information to the site that is not seen by the user.
 
 - Use Markdown to create new content or edit existing content
 
